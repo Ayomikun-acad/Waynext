@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waynext — Find your road</title>
+<meta name="description" content="Waynext helps Nigerian students find direction: which subjects, which skills, what next. One question at a time, one clear map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">🧭 Waynext</div>
+  <div class="tag">find your next way</div>
+</header>
+
+<main id="app">
+  <!-- HOME -->
+  <section id="home" class="screen active">
+    <h1>You have the internet.<br>You don't have a <em>map.</em></h1>
+    <p class="sub">Waynext asks you a few honest questions and gives you one clear road — what to learn, what to build, what to do next. Free. Two minutes. No account.</p>
+    <p class="where">Where are you right now?</p>
+    <div class="doors">
+      <button class="door" data-door="secondary">
+        <span class="door-icon">🎒</span>
+        <strong>Secondary school</strong>
+        <span>Choosing subjects, not sure what they lead to</span>
+        <span class="soon">Coming soon</span>
+      </button>
+      <button class="door live" data-door="undergrad">
+        <span class="door-icon">🎓</span>
+        <strong>University</strong>
+        <span>I picked a course. Now I feel lost</span>
+        <span class="go">Start →</span>
+      </button>
+      <button class="door" data-door="graduate">
+        <span class="door-icon">🚀</span>
+        <strong>Graduated</strong>
+        <span>School is done. What now?</span>
+        <span class="soon">Coming soon</span>
+      </button>
+    </div>
+    <p class="foot">Built in Nigeria, for Nigerian students. By a student who needed this map.</p>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="screen">
+    <div class="progress"><div id="bar"></div></div>
+    <p id="qcount" class="qcount"></p>
+    <h2 id="qtext"></h2>
+    <div id="options" class="options"></div>
+    <button id="back" class="back">← Back</button>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="result" class="screen">
+    <p class="kicker">🧭 YOUR WAYNEXT MAP</p>
+    <h2 id="r-title"></h2>
+    <div class="card honest"><h3>Your honest read</h3><p id="r-honest"></p></div>
+    <div class="card"><h3>⚡ Your unfair advantage</h3><p id="r-advantage"></p></div>
+    <div class="card"><h3>📅 This semester — 3 moves only</h3><ol id="r-semester"></ol></div>
+    <div class="card"><h3>🌱 This year</h3><ul id="r-year"></ul></div>
+    <div class="card"><h3>🎓 By graduation, walk out holding</h3><p id="r-graduation"></p></div>
+    <div class="card"><h3>📚 Free resources, in order</h3><ol id="r-resources"></ol></div>
+    <div class="card today"><h3>👉 One thing today</h3><p id="r-today"></p></div>
+    <div class="actions">
+      <button id="share" class="primary">Share my map on WhatsApp</button>
+      <button id="again" class="ghost">Start again</button>
+    </div>
+    <p class="foot">Waynext v1 — made by Olugbodi Ayomikun Emmanuel, a student who needed this map.</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
